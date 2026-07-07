@@ -1,0 +1,73 @@
+
+> doeflix@1.0.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.56.1:3000
+✓ Ready in 12.3s
+
+○ Compiling / ...
+ GET / 200 in 191ms (next.js: 13ms, proxy.ts: 33ms, application-code: 145ms)
+ GET / 200 in 404ms (next.js: 80ms, proxy.ts: 112ms, application-code: 212ms)
+○ Compiling /admin ...
+ GET /admin 200 in 5.5s (next.js: 5.3s, proxy.ts: 20ms, application-code: 158ms)
+  Reload env: .env.local
+✓ Compiled in 1764ms
+ GET /admin 200 in 1678ms (next.js: 576ms, proxy.ts: 686ms, application-code: 417ms)
+ GET /admin 200 in 523ms (next.js: 7ms, proxy.ts: 176ms, application-code: 340ms)
+ GET /admin 200 in 364ms (next.js: 36ms, proxy.ts: 27ms, application-code: 302ms)
+ GET /admin 200 in 364ms (next.js: 74ms, proxy.ts: 31ms, application-code: 259ms)
+ GET /admin 200 in 364ms (next.js: 100ms, proxy.ts: 34ms, application-code: 230ms)
+ GET /admin 200 in 363ms (next.js: 135ms, proxy.ts: 40ms, application-code: 188ms)
+ GET /admin 200 in 323ms (next.js: 44ms, proxy.ts: 207ms, application-code: 72ms)
+ GET / 500 in 2.9s (next.js: 461ms, proxy.ts: 49ms, application-code: 2.3s)
+ GET / 500 in 1046ms (next.js: 7ms, proxy.ts: 8ms, application-code: 1032ms)
+ GET / 200 in 1175ms (next.js: 34ms, proxy.ts: 53ms, application-code: 1089ms)
+ GET /admin 200 in 180ms (next.js: 40ms, proxy.ts: 23ms, application-code: 116ms)
+ GET /admin 200 in 745ms (next.js: 15ms, proxy.ts: 165ms, application-code: 565ms)
+ POST /admin 303 in 1370ms (next.js: 14ms, proxy.ts: 18ms, application-code: 1338ms)
+  └─ ƒ signIn({}) in 517ms app/admin/actions.ts
+ GET /admin 200 in 320ms (next.js: 20ms, proxy.ts: 19ms, application-code: 281ms)
+ GET /admin 200 in 719ms (next.js: 16ms, proxy.ts: 165ms, application-code: 538ms)
+ POST /admin 303 in 1109ms (next.js: 13ms, proxy.ts: 15ms, application-code: 1081ms)
+  └─ ƒ signIn({}) in 312ms app/admin/actions.ts
+ POST /admin 500 in 1333ms (next.js: 30ms, proxy.ts: 468ms, application-code: 835ms)
+  └─ ƒ createCollection({}) in 583ms app/admin/actions.ts
+ GET / 200 in 1419ms (next.js: 73ms, proxy.ts: 521ms, application-code: 826ms)
+ GET /admin 200 in 960ms (next.js: 24ms, proxy.ts: 342ms, application-code: 594ms)
+ POST /admin 500 in 2.7s (next.js: 17ms, proxy.ts: 607ms, application-code: 2.1s)
+  └─ ƒ createCollection({}) in 1099ms app/admin/actions.ts
+ GET /admin 200 in 789ms (next.js: 21ms, proxy.ts: 240ms, application-code: 528ms)
+ GET /admin 200 in 132ms (next.js: 10ms, proxy.ts: 15ms, application-code: 106ms)
+ POST /admin 303 in 515ms (next.js: 13ms, proxy.ts: 157ms, application-code: 345ms)
+  └─ ƒ signOut() in 176ms app/admin/actions.ts
+ GET / 200 in 417ms (next.js: 11ms, proxy.ts: 14ms, application-code: 392ms)
+ GET /admin 200 in 105ms (next.js: 11ms, proxy.ts: 12ms, application-code: 83ms)
+ GET /admin 200 in 667ms (next.js: 15ms, proxy.ts: 153ms, application-code: 499ms)
+ POST /admin 303 in 1088ms (next.js: 9ms, proxy.ts: 10ms, application-code: 1068ms)
+  └─ ƒ signIn({}) in 366ms app/admin/actions.ts
+ POST /admin 500 in 1958ms (next.js: 9ms, proxy.ts: 231ms, application-code: 1718ms)
+  └─ ƒ createCollection({}) in 926ms app/admin/actions.ts
+ GET /admin 200 in 1558ms (next.js: 98ms, proxy.ts: 656ms, application-code: 804ms)
+ GET /admin 200 in 155ms (next.js: 19ms, proxy.ts: 13ms, application-code: 122ms)
+ POST /admin 303 in 542ms (next.js: 12ms, proxy.ts: 177ms, application-code: 353ms)
+  └─ ƒ signOut() in 157ms app/admin/actions.ts
+ GET /admin 200 in 184ms (next.js: 11ms, proxy.ts: 16ms, application-code: 157ms)
+ GET /admin 200 in 640ms (next.js: 10ms, proxy.ts: 150ms, application-code: 481ms)
+ POST /admin 303 in 1011ms (next.js: 14ms, proxy.ts: 16ms, application-code: 981ms)
+  └─ ƒ signIn({}) in 304ms app/admin/actions.ts
+ GET /admin 200 in 635ms (next.js: 12ms, proxy.ts: 174ms, application-code: 449ms)
+ POST /admin 303 in 3.1s (next.js: 10ms, proxy.ts: 293ms, application-code: 2.8s)
+  └─ ƒ createCollection({}) in 2154ms app/admin/actions.ts
+○ Compiling /admin/collections/[id] ...
+ GET /admin/collections/7afe2218-05b0-4546-878e-c9769668f2bb 200 in 8.7s (next.js: 7.9s, proxy.ts: 172ms, application-code: 641ms)
+ GET /admin/collections/7afe2218-05b0-4546-878e-c9769668f2bb 200 in 1144ms (next.js: 43ms, proxy.ts: 241ms, application-code: 860ms)
+ GET /admin/collections/7afe2218-05b0-4546-878e-c9769668f2bb 200 in 772ms (next.js: 17ms, proxy.ts: 194ms, application-code: 561ms)
+ GET /admin/collections/7afe2218-05b0-4546-878e-c9769668f2bb 200 in 772ms (next.js: 19ms, proxy.ts: 287ms, application-code: 466ms)
+ GET /admin/collections/7afe2218-05b0-4546-878e-c9769668f2bb 200 in 1080ms (next.js: 77ms, proxy.ts: 548ms, application-code: 454ms)
+ GET /collections/7afe2218-05b0-4546-878e-c9769668f2bb 200 in 4.5s (next.js: 4.1s, proxy.ts: 191ms, application-code: 291ms)
+ GET / 200 in 1131ms (next.js: 57ms, proxy.ts: 643ms, application-code: 432ms)
+ GET /admin 200 in 1016ms (next.js: 13ms, proxy.ts: 344ms, application-code: 659ms)
+ GET /admin/collections/7afe2218-05b0-4546-878e-c9769668f2bb 200 in 670ms (next.js: 48ms, proxy.ts: 161ms, application-code: 461ms)
+ GET /admin 200 in 2.0s (next.js: 98ms, proxy.ts: 856ms, application-code: 1058ms)

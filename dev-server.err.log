@@ -1,0 +1,64 @@
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+⨯ Error: {"code":"PGRST205","details":null,"hint":null,"message":"Could not find the table 'public.collections' in the schema cache"}
+    at ignore-listed frames {
+  digest: '2494462699@E394'
+}
+[browser] Uncaught Error: {code: ..., details: Null, hint: Null, message: ...}
+⨯ Error: {"code":"PGRST205","details":null,"hint":null,"message":"Could not find the table 'public.collections' in the schema cache"}
+    at ignore-listed frames {
+  digest: '2494462699@E394'
+}
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+⨯ Error [StorageApiError]: new row violates row-level security policy
+    at ignore-listed frames {
+  __isStorageError: true,
+  namespace: 'storage',
+  status: 400,
+  statusCode: '403',
+  digest: '3501018355'
+}
+[browser] Uncaught StorageApiError: new row violates row-level security policy
+    at form (<anonymous>)
+    at AdminPage (app\admin\page.tsx:58:11)
+  56 |
+  57 |         <section className="mt-8 grid gap-6 lg:grid-cols-[380px_1fr]">
+> 58 |           <form action={createCollection} className="h-fit rounded-lg border border-white/...
+     |           ^
+  59 |             <div className="mb-5 flex items-center gap-2"><Plus className="text-netflix" /...
+  60 |             <div className="space-y-4">
+  61 |               <input name="title" placeholder="Ooty" required className="w-full rounded bo...
+⨯ Error: {"code":"42501","details":null,"hint":null,"message":"new row violates row-level security policy for table \"collections\""}
+    at ignore-listed frames {
+  digest: '101318741@E394'
+}
+[browser] Uncaught Error: {code: "42501", details: Null, hint: ..., message: ...}
+    at form (<anonymous>)
+    at AdminPage (app\admin\page.tsx:58:11)
+  56 |
+  57 |         <section className="mt-8 grid gap-6 lg:grid-cols-[380px_1fr]">
+> 58 |           <form action={createCollection} className="h-fit rounded-lg border border-white/...
+     |           ^
+  59 |             <div className="mb-5 flex items-center gap-2"><Plus className="text-netflix" /...
+  60 |             <div className="space-y-4">
+  61 |               <input name="title" placeholder="Ooty" required className="w-full rounded bo...
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+⨯ Error: {"code":"42501","details":null,"hint":null,"message":"new row violates row-level security policy for table \"collections\""}
+    at ignore-listed frames {
+  digest: '101318741@E394'
+}
+[browser] Uncaught Error: {code: "42501", details: Null, hint: ..., message: ...}
+    at form (<anonymous>)
+    at AdminPage (app\admin\page.tsx:58:11)
+  56 |
+  57 |         <section className="mt-8 grid gap-6 lg:grid-cols-[380px_1fr]">
+> 58 |           <form action={createCollection} className="h-fit rounded-lg border border-white/...
+     |           ^
+  59 |             <div className="mb-5 flex items-center gap-2"><Plus className="text-netflix" /...
+  60 |             <div className="space-y-4">
+  61 |               <input name="title" placeholder="Ooty" required className="w-full rounded bo...
+[browser] Image with src "https://ckcgzxjvowjnaujmvhpb.supabase.co/storage/v1/object/public/memories/covers/2dbda280-a754-4592-88a6-8fe42cd2afce.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Image with src "https://ckcgzxjvowjnaujmvhpb.supabase.co/storage/v1/object/public/memories/covers/2dbda280-a754-4592-88a6-8fe42cd2afce.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[browser] Image with src "https://ckcgzxjvowjnaujmvhpb.supabase.co/storage/v1/object/public/memories/covers/2dbda280-a754-4592-88a6-8fe42cd2afce.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
